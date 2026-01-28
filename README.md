@@ -9,7 +9,7 @@
 
 <!-- Animated Typing -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A6AE2&center=true&vCenter=true&random=false&width=435&lines=Backend+%2F+Fullstack+Developer;Open+Source+Contributor;Python+%7C+Go+%7C+Dart+%7C+Web" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A6AE2&center=true&vCenter=true&random=false&width=435&lines=Backend+%2F+Fullstack+Developer;Open+Source+Contributor;Go+%7C+Python+%7C+Dart+%7C+Web" alt="Typing SVG" />
 </div>
 
 <!-- About Me Section -->
@@ -26,10 +26,10 @@
 ## 🛠️ Stack & Technologies
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -40,7 +40,7 @@
 
 
 <!-- Featured Projects -->
-## 🚀 Featured Work
+<!-- ## 🚀 Featured Work
 
 <div align="center">
   <table>
@@ -55,21 +55,21 @@
         <p align="center">Flutter open source crossplatform application for music</p>
       </td>
       <td width="50%">
-        <h3 align="center">Open Source Utilities</h3>
+        <h3 align="center">Soft skills trainer</h3>
         <p align="center">
           <a href="https://github.com/sevaustav" target="_blank">
             <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" width="30" />
           </a>
         </p>
-        <p align="center">CLI tools, app configs, and frameworks made to simplify everyday dev tasks</p>
+        <p align="center">Web application - soft skills trainer, real time situation simulator</p>
       </td>
     </tr>
   </table>
-</div>
+</div> -->
 
 
 
-<!-- Interests -->
+<!-- Interests 
 ## 🎨 Interests & Hobbies
 
 <div align="center">
@@ -82,7 +82,7 @@
       <td>📚 Literature</td>
     </tr>
   </table>
-</div>
+</div> -->
 
 
 
