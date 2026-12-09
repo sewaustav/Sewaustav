@@ -1,93 +1,21 @@
-<!-- Animated Header -->
-<div align="center">
-  <h1>
-    Hello there, I'm Seva Ustav 👋
-  </h1>
-  
-  [![Telegram Badge](https://img.shields.io/badge/-@sewaustaff-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sewaustaff)
-</div>
+# Hello there, I'm Seva Ustav 👋
 
-<!-- Animated Typing -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A6AE2&center=true&vCenter=true&random=false&width=435&lines=Backend+%2F+Fullstack+Developer;Open+Source+Contributor;Go+%7C+Python+%7C+Dart+%7C+Web" alt="Typing SVG" />
-</div>
+[![Telegram](https://img.shields.io/badge/-@sewaustaff-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sewaustaff)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sewaustav/)
 
-<!-- About Me Section -->
-## 💫 About Me
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A6AE2&center=true&vCenter=true&random=false&width=435&lines=Backend+%2F+Fullstack+Developer)](https://git.io/typing-svg)
 
-- 👨‍💻 Backend / Fullstack developer  
-- 🧰 Publishing open-source apps, utilities, and configs  
-- 🚀 Focused on building clean, efficient, and maintainable code  
-- 🌱 Always learning new technologies and exploring ideas  
-- 💬 Open for collaboration on interesting projects  
-- 🎯 Passionate about solving real-world problems through code  
+## About Me
 
-<!-- Skills Section -->
-## 🛠️ Stack & Technologies
+- Backend / Fullstack Developer
+- Publishing open-source projects, utilities, and configs
+- Open to interesting projects and collaboration
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</div>
+## Stack
 
-
-
-<!-- Featured Projects -->
-<!-- ## 🚀 Featured Work
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <h3 align="center">Crossplatform musical player</h3>
-        <p align="center">
-          <a href="https://github.com/sevaustav" target="_blank">
-            <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" width="30" />
-          </a>
-        </p>
-        <p align="center">Flutter open source crossplatform application for music</p>
-      </td>
-      <td width="50%">
-        <h3 align="center">Soft skills trainer</h3>
-        <p align="center">
-          <a href="https://github.com/sevaustav" target="_blank">
-            <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" width="30" />
-          </a>
-        </p>
-        <p align="center">Web application - soft skills trainer, real time situation simulator</p>
-      </td>
-    </tr>
-  </table>
-</div> -->
-
-
-
-<!-- Interests 
-## 🎨 Interests & Hobbies
-
-<div align="center">
-  <table>
-    <tr>
-      <td>⚽ Football</td>
-      <td>🏋️ Gym</td>
-      <td>🏎️ Formula 1</td>
-      <td>💻 Programming</td>
-      <td>📚 Literature</td>
-    </tr>
-  </table>
-</div> -->
-
-
-
-
-
-
-
-
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
